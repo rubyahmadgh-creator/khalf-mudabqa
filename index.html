@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>مطابقة - خلف</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شاشة البداية -->
+<div id="startScreen" class="screen active">
+    <h1>🎨 مطابقة - خلف</h1>
+    <button id="startBtn" onclick="startGame()">ابدأ</button>
+</div>
+
+<!-- شاشة اللعبة -->
+<div id="gameScreen" class="screen">
+    <div class="container">
+        <img id="leftImage" class="game-image" onclick="selectAnswer(false)">
+        <img id="mainImage" class="game-image" onclick="selectAnswer(true)">
+        <video id="fariedVideo" class="faried" autoplay muted></video>
+    </div>
+    <audio id="voiceAudio"></audio>
+    <div id="flash" class="flash"></div>
+</div>
+
+<!-- شاشة النهاية -->
+<div id="endScreen" class="screen">
+    <video id="rewardVideo" autoplay></video>
+    <audio id="rewardAudio"></audio>
+    <h1>👏 أحسنت!</h1>
+    <button onclick="exitGame()">إنهاء اللعب</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
